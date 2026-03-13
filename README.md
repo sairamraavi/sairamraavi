@@ -3,7 +3,7 @@
 <h3 align="center">Senior Software Engineer | Full Stack Developer | DevOps Enthusiast</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?lines=Senior+Software+Engineer;Full+Stack+Developer;DevOps+Enthusiast;6%2B+Years+Experience;Learning+DevOps+%26+Cloud&center=true&width=500&height=45"/>
+<img src="https://readme-typing-svg.herokuapp.com?lines=Senior+Software+Engineer;Full+Stack+Developer;DevOps+Enthusiast;7%2B+Years+Experience;Learning+DevOps+%26+Cloud&center=true&width=500&height=45"/>
 </p>
 
 <p align="center">
