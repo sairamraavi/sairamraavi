@@ -14,7 +14,7 @@
 
 # 👨‍💻 About Me
 
-* 💻 **6+ years experience in Full Stack Development**
+* 💻 **7+ years experience in Full Stack Development**
 * 🔧 Expertise in **Drupal, PHP, Angular, React & .NET**
 * 🐳 Currently learning **DevOps, Docker, Linux & CI/CD**
 * ⚙️ Passionate about **Automation, Infrastructure & Cloud**
